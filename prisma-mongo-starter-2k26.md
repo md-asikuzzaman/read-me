@@ -67,7 +67,7 @@ For this Prisma v6 setup, you do not need `prisma.config.ts`. The database URL w
 ### Configure `.env`
 
 ```env
-DATABASE_URL="mongodb+srv://USERNAME:PASSWORD@mycluster.mongodb.net/my-database?retryWrites=true&w=majority"
+DATABASE_URL="mongodb+srv://username:password@mycluster.fceee79.mongodb.net/db_name?retryWrites=true&w=majority"
 ```
 
 Replace:
